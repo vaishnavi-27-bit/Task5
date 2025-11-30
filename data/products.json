@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 14",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1678747646173-5381e3fba3c9?w=800&q=60",
+    "description": "Latest iPhone with A15 Bionic chip and advanced dual-camera system."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S22",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1603898037225-d4efa37d9cee?w=800&q=60",
+    "description": "Premium AMOLED display smartphone with fast performance."
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM4 Headphones",
+    "price": 199,
+    "image": "https://images.unsplash.com/photo-1580894732444-8ecded938c46?w=800&q=60",
+    "description": "Top-tier noise-cancelling wireless headphones."
+  }
+]
